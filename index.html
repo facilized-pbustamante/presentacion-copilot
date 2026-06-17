@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft 365 Copilot — Capacitación interna</title>
+  <link rel="stylesheet" href="fonts/local.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress"><div class="progress__bar" id="progressBar"></div></div>
+  <div class="brandmark"><img class="brandmark__logo" src="assets/logo.png" alt="Chile Autos" /><span class="brandmark__txt">Chile Autos <span class="brandmark__sub">· Data &amp; BI</span></span></div>
+
+  <main id="deck" class="deck">
+
+    <!-- ========== PORTADA ========== -->
+    <section class="slide slide--cover" data-section="Inicio">
+      <div class="cover__glow"></div>
+      <div class="cover__content">
+        <div class="badge"><span class="dot"></span> Chile Autos · Data &amp; BI — Capacitación interna</div>
+        <h1>Microsoft 365 <span class="grad">Copilot</span></h1>
+        <p class="cover__sub">Uso práctico y aplicable al día a día de todas las personas</p>
+        <div class="cover__meta">
+          <div><span class="k">Facilitador</span><span class="v">Pablo Bustamante</span></div>
+          <div><span class="k">Formato</span><span class="v">Sesión práctica con demos</span></div>
+          <div><span class="k">Duración</span><span class="v">90 min · práctica</span></div>
+        </div>
+      </div>
+      <div class="cover__hint">Usa ← → o la barra espaciadora para navegar · presiona <kbd>F</kbd> pantalla completa</div>
+    </section>
+
+    <!-- ========== OBJETIVO ========== -->
+    <section class="slide" data-section="Inicio">
+      <div class="kicker">Objetivo de la sesión</div>
+      <h2>¿Para qué estamos hoy aquí?</h2>
+      <p class="lead">
+        Entender <b>buenas prácticas</b> de cómo los equipos están utilizando —o podrían utilizar—
+        Copilot dentro de Microsoft 365 para <b>eficientar</b>, <b>automatizar tareas</b> y
+        <b>apoyar la toma de decisiones</b>.
+      </p>
+      <div class="cards cards--3">
+        <div class="card"><div class="card__ico">⚡</div><h3>Eficientar</h3><p>Hacer en minutos lo que hoy toma horas.</p></div>
+        <div class="card"><div class="card__ico">🔁</div><h3>Automatizar</h3><p>Quitarte de encima lo repetitivo.</p></div>
+        <div class="card"><div class="card__ico">🧭</div><h3>Decidir mejor</h3><p>Convertir información en claridad.</p></div>
+      </div>
+      <div class="goal-pill">🎯 Meta concreta: que cada persona salga con <b>al menos un caso de uso</b> aplicable a su trabajo.</div>
+    </section>
+
+    <!-- ========== RUTA / METODOLOGÍA ========== -->
+    <section class="slide" data-section="Inicio">
+      <div class="kicker">Cómo trabajaremos hoy</div>
+      <h2>La ruta de la clase</h2>
+      <div class="route">
+        <div class="route__step" data-n="1"><div class="route__ico">💡</div><h3>Activación de conceptos</h3><p>Qué sabemos, qué imaginamos, qué mitos hay.</p></div>
+        <div class="route__arrow">→</div>
+        <div class="route__step" data-n="2"><div class="route__ico">🛠️</div><h3>Desarrollo</h3><p>Qué hace Copilot, app por app.</p></div>
+        <div class="route__arrow">→</div>
+        <div class="route__step" data-n="3"><div class="route__ico">🤚</div><h3>Trabajo práctico</h3><p>Lo escribimos y probamos juntos.</p></div>
+        <div class="route__arrow">→</div>
+        <div class="route__step" data-n="4"><div class="route__ico">✅</div><h3>Síntesis</h3><p>Qué nos llevamos y a qué nos comprometemos.</p></div>
+      </div>
+    </section>
+
+    <!-- ========== AGENDA Y TIEMPOS ========== -->
+    <section class="slide slide--agenda" data-section="Inicio">
+      <div class="kicker">Cómo se distribuye la sesión</div>
+      <h2>Agenda y tiempos <span class="grad">· 90 min</span></h2>
+      <div class="agenda">
+        <div class="agenda__row"><span class="agenda__time">10′</span><span class="agenda__ph">💡 Apertura</span><span class="agenda__d">Bienvenida, objetivo y ruta de la clase</span></div>
+        <div class="agenda__row"><span class="agenda__time">15′</span><span class="agenda__ph">💡 Activación de conceptos</span><span class="agenda__d">Qué es Copilot, mitos y lluvia de ideas</span></div>
+        <div class="agenda__row"><span class="agenda__time">35′</span><span class="agenda__ph">🛠️ Desarrollo</span><span class="agenda__d">Los 6 temas con demostraciones en vivo</span></div>
+        <div class="agenda__row"><span class="agenda__time">5′</span><span class="agenda__ph">☕ Pausa</span><span class="agenda__d">Café y preguntas rápidas</span></div>
+        <div class="agenda__row"><span class="agenda__time">20′</span><span class="agenda__ph">🤚 Trabajo práctico</span><span class="agenda__d">Laboratorio de prompts y casos de uso</span></div>
+        <div class="agenda__row"><span class="agenda__time">5′</span><span class="agenda__ph">✅ Síntesis</span><span class="agenda__d">Cierre, recursos y compromiso individual</span></div>
+      </div>
+    </section>
+
+    <!-- ========== DIVISOR 1 ========== -->
+    <section class="slide slide--divider" data-section="1 · Activación">
+      <div class="divider__n">01</div>
+      <div class="divider__ico">💡</div>
+      <h2>Activación de conceptos</h2>
+      <p>Antes de las herramientas, partamos de lo que ya intuimos.</p>
+      <span class="timechip">⏱ 15 min</span>
+    </section>
+
+    <!-- ¿Qué es Copilot? -->
+    <section class="slide" data-section="1 · Activación">
+      <div class="kicker">Punto de partida</div>
+      <h2>¿Qué es Microsoft 365 Copilot?</h2>
+      <p class="lead">
+        Un <b>asistente de IA</b> integrado dentro de las apps que ya usas —Outlook, Teams,
+        Word, Excel, PowerPoint— que entiende <b>tu contexto de trabajo</b>
+        (tus correos, archivos, reuniones y chats) para ayudarte a redactar, resumir,
+        analizar y actuar.
+      </p>
+      <div class="cards cards--2">
+        <div class="card card--good"><h3>👍 Lo importante</h3><p>No es un chat genérico aparte: vive <b>dentro de tu trabajo</b> y respeta los permisos que ya tienes. Solo ve lo que tú puedes ver.</p></div>
+        <div class="card"><h3>🧠 En una frase</h3><p>Tú diriges, Copilot ejecuta el borrador. <b>Tú siempre decides y validas</b> el resultado.</p></div>
+      </div>
+    </section>
+
+    <!-- Pregunta detonante -->
+    <section class="slide slide--ask" data-section="1 · Activación">
+      <div class="kicker">Lluvia de ideas (1–2 min)</div>
+      <h2>Pregunta para todos 🙋</h2>
+      <div class="bigq">¿Qué tarea <span class="grad">repetitiva o tediosa</span> haces cada semana y desearías quitarte de encima?</div>
+      <p class="muted">Piensa en correos, minutas, reportes, resúmenes, búsquedas de información… Guarda tu respuesta: la usaremos en el trabajo práctico.</p>
+    </section>
+
+    <!-- Mitos -->
+    <section class="slide" data-section="1 · Activación">
+      <div class="kicker">Derribando mitos</div>
+      <h2>Lo que Copilot <u>no</u> es</h2>
+      <div class="myth">
+        <div class="myth__row"><span class="myth__x">✕</span><div><b>No reemplaza tu criterio.</b> Genera borradores; la decisión y la responsabilidad siguen siendo tuyas.</div></div>
+        <div class="myth__row"><span class="myth__x">✕</span><div><b>No ve datos ajenos.</b> Solo accede a lo que tú ya tienes permiso de ver en la organización.</div></div>
+        <div class="myth__row"><span class="myth__x">✕</span><div><b>No siempre acierta a la primera.</b> Es conversacional: se corrige y refina iterando.</div></div>
+        <div class="myth__row"><span class="myth__x">✕</span><div><b>No es infalible.</b> Puede equivocarse o inventar: <b>siempre revisa</b> antes de enviar o publicar.</div></div>
+      </div>
+    </section>
+
+    <!-- ========== DIVISOR 2 ========== -->
+    <section class="slide slide--divider" data-section="2 · Desarrollo">
+      <div class="divider__n">02</div>
+      <div class="divider__ico">🛠️</div>
+      <h2>Desarrollo</h2>
+      <p>El temario, app por app, con ejemplos reales.</p>
+      <span class="timechip">⏱ 35 min</span>
+    </section>
+
+    <!-- Tema 1: Día a día -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">Tema 1 · Quick wins transversales</div>
+      <h2>Copilot en el día a día</h2>
+      <div class="cards cards--3">
+        <div class="card"><div class="app app--outlook">Outlook</div><p>Resume <b>hilos largos</b> de correo, prioriza la bandeja y redacta borradores y respuestas con el tono que pidas.</p></div>
+        <div class="card"><div class="app app--teams">Teams</div><p>Resume <b>conversaciones de chat</b> y canales: ponte al día de lo que te perdiste en segundos.</p></div>
+        <div class="card"><div class="app app--word">Word</div><p>Crea <b>borradores de documentos</b> desde una idea y reescribe o ajusta el tono de párrafos.</p></div>
+      </div>
+      <div class="demo">▶ <b>Demo:</b> “Resume este hilo en 5 puntos y dime qué espera de mí cada persona, con una lista de tareas pendientes.”</div>
+    </section>
+
+    <!-- Tema 2: Reuniones -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">Tema 2 · Teams</div>
+      <h2>Reuniones más productivas</h2>
+      <p class="lead">Con la reunión grabada o transcrita, Copilot genera el <b>recap</b> automáticamente.</p>
+      <div class="cards cards--3">
+        <div class="card"><div class="card__ico">📝</div><h3>Minuta automática</h3><p>Temas tratados y quién dijo qué, sin escribir notas a mano.</p></div>
+        <div class="card"><div class="card__ico">🤝</div><h3>Acuerdos y decisiones</h3><p>Identifica decisiones y responsables de cada tema.</p></div>
+        <div class="card"><div class="card__ico">📌</div><h3>Seguimiento</h3><p>Lista de acciones posteriores con dueño y contexto.</p></div>
+      </div>
+      <div class="note">💡 ¿Llegaste tarde? Pregúntale: <i>“¿Qué me perdí y se mencionó mi nombre?”</i> · Requiere licencia Copilot / Teams Premium.</div>
+    </section>
+
+    <!-- Tema 3: Análisis y síntesis -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">Tema 3 · Análisis</div>
+      <h2>Análisis y síntesis de información</h2>
+      <div class="cards cards--2">
+        <div class="card"><div class="app app--ppt">PowerPoint</div><p>Resume una presentación larga y <b>extrae los mensajes clave</b>; o crea un deck desde un documento.</p></div>
+        <div class="card"><div class="app app--excel">Excel</div><p>Pregunta en lenguaje natural: <i>“muéstrame el crecimiento trimestre a trimestre”</i> → crea fórmulas, tablas y detecta tendencias y anomalías.</p></div>
+      </div>
+      <div class="demo">▶ <b>Demo:</b> “Convierte este informe de 12 páginas en un resumen ejecutivo con exactamente 3 conclusiones clave.”</div>
+    </section>
+
+    <!-- Tema 4: Automatización -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">Tema 4 · Automatización simple</div>
+      <h2>Quitarte lo repetitivo</h2>
+      <div class="cards cards--3">
+        <div class="card"><div class="card__ico">🌅</div><h3>Resumen diario</h3><p>“Resume mis correos, chats y reuniones de las últimas 24 h y destaca lo urgente.”</p></div>
+        <div class="card"><div class="card__ico">📊</div><h3>Reportes recurrentes</h3><p>Plantillas de informes y agendas que se repiten cada semana o mes.</p></div>
+        <div class="card"><div class="card__ico">⏰</div><h3>Prompts agendados</h3><p>Programa un resumen a las 8 AM y empieza el día ya enfocado.</p></div>
+      </div>
+      <div class="note">🚀 En 2026 las capacidades <b>agentic</b> en Word, Excel y PowerPoint permiten que Copilot ejecute pasos por ti, no solo sugiera.</div>
+    </section>
+
+    <!-- Tema 5: Buenas prácticas GCSE -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">Tema 5 · La habilidad más importante</div>
+      <h2>Cómo pedir bien: método <span class="grad">GCSE</span></h2>
+      <p class="lead">Un buen prompt tiene cuatro ingredientes. Mientras más completos, mejor el resultado.</p>
+      <div class="gcse">
+        <div class="gcse__item"><span class="gcse__l">G</span><div><b>Goal · Objetivo</b><p>Qué quieres lograr, de forma específica.</p></div></div>
+        <div class="gcse__item"><span class="gcse__l">C</span><div><b>Context · Contexto</b><p>Para quién es, antecedentes, propósito.</p></div></div>
+        <div class="gcse__item"><span class="gcse__l">S</span><div><b>Source · Fuente</b><p>De dónde sacar la info: este correo, archivo, reunión.</p></div></div>
+        <div class="gcse__item"><span class="gcse__l">E</span><div><b>Expectation · Formato</b><p>Largo, tono, estilo: tabla, lista, 3 puntos…</p></div></div>
+      </div>
+    </section>
+
+    <!-- GCSE ejemplo malo vs bueno -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">GCSE en acción</div>
+      <h2>De un prompt pobre a uno potente</h2>
+      <div class="cards cards--2">
+        <div class="card card--bad">
+          <h3>🚫 Prompt pobre</h3>
+          <p class="prompt">“Resume esto.”</p>
+          <p class="muted">Sin objetivo claro, sin contexto, sin formato. Resultado genérico.</p>
+        </div>
+        <div class="card card--good">
+          <h3>✅ Prompt con GCSE</h3>
+          <p class="prompt">“Resume <u>este hilo de correo</u> <b>(S)</b> en una <b>tabla</b> <b>(E)</b> con remitente, tema y acción recomendada, para preparar mi <b>reunión de las 3 PM con el cliente</b> <b>(G+C)</b>.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tema 6: Casos reales -->
+    <section class="slide" data-section="2 · Desarrollo">
+      <div class="kicker">Tema 6 · Casos reales por área</div>
+      <h2>Ejemplos aplicables internos</h2>
+      <div class="usecases">
+        <div class="uc"><span class="uc__tag">Ventas</span> Preparar reuniones con clientes resumiendo correos y notas previas.</div>
+        <div class="uc"><span class="uc__tag">Finanzas</span> Detectar anomalías y tendencias en planillas, en lenguaje natural.</div>
+        <div class="uc"><span class="uc__tag">RR.HH.</span> Borradores de comunicados y respuestas a preguntas frecuentes.</div>
+        <div class="uc"><span class="uc__tag">Operaciones</span> Convertir notas desordenadas de reunión en tareas con dueño y fecha.</div>
+        <div class="uc"><span class="uc__tag">Gerencias</span> Resumen ejecutivo de informes largos en 3 conclusiones.</div>
+        <div class="uc"><span class="uc__tag">Todos</span> Resumen diario de bandeja, chats y reuniones cada mañana.</div>
+      </div>
+    </section>
+
+    <!-- ========== PAUSA ========== -->
+    <section class="slide slide--divider slide--break" data-section="Pausa">
+      <div class="divider__ico">☕</div>
+      <h2>Pausa</h2>
+      <p>Estiramos las piernas y volvemos con la parte práctica.</p>
+      <span class="timechip">⏱ 5 min</span>
+    </section>
+
+    <!-- ========== DIVISOR 3 ========== -->
+    <section class="slide slide--divider" data-section="3 · Práctica">
+      <div class="divider__n">03</div>
+      <div class="divider__ico">🤚</div>
+      <h2>Trabajo práctico</h2>
+      <p>Ahora lo hacemos nosotros.</p>
+      <span class="timechip">⏱ 20 min</span>
+    </section>
+
+    <!-- Ejercicio guiado -->
+    <section class="slide" data-section="3 · Práctica">
+      <div class="kicker">Ejercicio 1 · Guiado (5 min)</div>
+      <h2>Construye tu prompt con GCSE</h2>
+      <p class="lead">Toma la tarea repetitiva que pensaste al inicio y completa la plantilla:</p>
+      <div class="fill">
+        <div class="fill__row"><span class="fill__l">G</span><span class="fill__line">Quiero que Copilot ______________________________</span></div>
+        <div class="fill__row"><span class="fill__l">C</span><span class="fill__line">El contexto es ______________________________</span></div>
+        <div class="fill__row"><span class="fill__l">S</span><span class="fill__line">Usa la información de ______________________________</span></div>
+        <div class="fill__row"><span class="fill__l">E</span><span class="fill__line">Entrégamelo como ______________________________</span></div>
+      </div>
+      <div class="note">✍️ Escríbelo en papel o en el chat de la reunión. Lo probamos en vivo.</div>
+    </section>
+
+    <!-- Laboratorio: retos a elegir -->
+    <section class="slide" data-section="3 · Práctica">
+      <div class="kicker">Laboratorio en vivo · elige tu reto (8 min)</div>
+      <h2>Pruébalo ahora 🧪</h2>
+      <p class="lead">Abre Copilot en tu app y resuelve <b>uno</b> según tu nivel. Si no tienes licencia, escribe el prompt y lo corremos en pantalla.</p>
+      <div class="cards cards--3">
+        <div class="card"><div class="card__ico">🟢</div><h3>Básico · Outlook</h3><p>“Resume el último hilo de correo de mi bandeja en 5 puntos y dime qué espera de mí cada persona.”</p></div>
+        <div class="card"><div class="card__ico">🟡</div><h3>Intermedio · Teams/Word</h3><p>“Convierte estas notas de reunión en una lista de acciones con responsable y fecha, en una tabla.”</p></div>
+        <div class="card"><div class="card__ico">🔴</div><h3>Avanzado · Excel/PPT</h3><p>“Analiza esta planilla, detecta la tendencia del último trimestre y propón 3 conclusiones para una diapositiva.”</p></div>
+      </div>
+      <div class="note">🔁 ¿No salió a la primera? Refínalo: agrega contexto, fuente o formato (GCSE). Itera 2–3 veces.</div>
+    </section>
+
+    <!-- Reto -->
+    <section class="slide slide--ask" data-section="3 · Práctica">
+      <div class="kicker">Ejercicio 2 · Tu reto personal</div>
+      <h2>Identifica <span class="grad">tu</span> caso de uso 🎯</h2>
+      <div class="bigq">¿Cuál de los casos de hoy puedes aplicar <b>esta misma semana</b> en tu trabajo?</div>
+      <p class="muted">Compártelo con quien tienes al lado en una frase: “Yo voy a usar Copilot para ______.”</p>
+    </section>
+
+    <!-- ========== DIVISOR 4 ========== -->
+    <section class="slide slide--divider" data-section="4 · Síntesis">
+      <div class="divider__n">04</div>
+      <div class="divider__ico">✅</div>
+      <h2>Síntesis</h2>
+      <p>Qué nos llevamos.</p>
+      <span class="timechip">⏱ 5 min</span>
+    </section>
+
+    <!-- Takeaways -->
+    <section class="slide" data-section="4 · Síntesis">
+      <div class="kicker">Para recordar</div>
+      <h2>5 ideas clave</h2>
+      <ol class="takeaways">
+        <li><b>Copilot vive donde trabajas</b> y solo ve lo que tú puedes ver.</li>
+        <li><b>Tú diriges, Copilot ejecuta</b> el borrador: siempre revisa antes de enviar.</li>
+        <li><b>El prompt manda:</b> usa <b>GCSE</b> (Objetivo, Contexto, Fuente, Formato).</li>
+        <li><b>Empieza por lo repetitivo:</b> resúmenes, minutas, reportes recurrentes.</li>
+        <li><b>Itera:</b> si no salió, refínalo. Es una conversación, no un botón mágico.</li>
+      </ol>
+    </section>
+
+    <!-- Compromiso -->
+    <section class="slide slide--ask" data-section="4 · Síntesis">
+      <div class="kicker">Tu compromiso</div>
+      <h2>Un solo paso 👣</h2>
+      <div class="bigq">Antes del viernes, voy a usar Copilot para <span class="grad">________________</span></div>
+      <p class="muted">Una acción pequeña y concreta vale más que diez intenciones. Empieza por ahí.</p>
+    </section>
+
+    <!-- Recursos / Fuentes -->
+    <section class="slide" data-section="4 · Síntesis">
+      <div class="kicker">Para seguir aprendiendo</div>
+      <h2>Recursos y fuentes</h2>
+      <div class="links">
+        <a href="https://m365.cloud.microsoft/copilot-prompts" target="_blank" rel="noopener">🗂️ Galería oficial de prompts de Microsoft 365 Copilot</a>
+        <a href="https://support.microsoft.com/es-es/topic/get-better-results-with-copilot-prompting-77251d6c-e162-479d-b398-9e46cf73da55" target="_blank" rel="noopener">✍️ Mejores resultados al escribir prompts (Soporte Microsoft)</a>
+        <a href="https://support.microsoft.com/en-us/office/use-copilot-in-microsoft-teams-meetings-0bf9dd3c-96f7-44e2-8bb8-790bedf066b1" target="_blank" rel="noopener">📝 Copilot en reuniones de Teams</a>
+        <a href="https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview" target="_blank" rel="noopener">📚 ¿Qué es Microsoft 365 Copilot? (Microsoft Learn)</a>
+        <a href="https://learn.microsoft.com/en-us/training/paths/empower-workforce-copilot-use-cases/" target="_blank" rel="noopener">🎓 Casos de uso por área (Microsoft Learn)</a>
+        <a href="https://adoption.microsoft.com/en-us/copilot/user-engagement-tools-and-templates/" target="_blank" rel="noopener">🧰 Plantillas y herramientas de adopción</a>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <section class="slide slide--cover slide--end" data-section="Cierre">
+      <div class="cover__glow"></div>
+      <div class="cover__content">
+        <div class="badge"><span class="dot"></span> ¡Gracias!</div>
+        <h1>¿Conversamos?</h1>
+        <p class="cover__sub">Quedo atenta a sus comentarios, dudas y casos de uso.</p>
+        <div class="goal-pill">🎯 Recuerda: <b>un</b> caso de uso aplicable esta semana.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Controles -->
+  <nav class="nav">
+    <button id="prev" class="nav__btn" aria-label="Anterior">‹</button>
+    <div class="nav__counter"><span id="cur">1</span> / <span id="total">1</span></div>
+    <button id="next" class="nav__btn" aria-label="Siguiente">›</button>
+  </nav>
+  <div class="section-tag" id="sectionTag"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
